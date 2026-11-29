@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,">
+<title>Copy hashtag</title>
+<!--
+  TRANG COPY TIEU DE + HASHTAG cho TikTok Auto (KHAC BAN MAC [tinh nang moi 29/11]).
+  Nut "CHAM VAO DAY DE COPY" trong file "a hashtag", "b hashtag", "c hashtag" mo trang nay voi dong chu nam SAU
+  dau # cua duong link:  .../#v1.<base64url cua JSON UTF-8 {"n": nhan video, "t": dong copy}>
+  Trinh duyet KHONG gui phan sau dau # len may chu: trang nay khong nhan, khong luu dong chu nao.
+  4 file: index.html, copy.css, copy.js (doc link + copy), trang.js (giao dien). Tach nho vi GitHub chi nhan link
+  tao file toi ~8000 ky tu. Dat len mang MOT lan; sua file nao thi tai len lai file do. Doi dinh dang link -> "v2".
+-->
+<link rel="stylesheet" href="copy.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <b id="nhan">Copy hashtag</b>
+    <div id="mark">&nbsp;</div>
+  </header>
+  <div id="zone">
+    <div id="wrap">
+      <div id="text">Đang mở…</div>
+      <div class="hint">👆 CHẠM BẤT KỲ ĐÂU TRONG KHUNG NÀY ĐỂ COPY</div>
+    </div>
+  </div>
+  <div id="panel">
+    <textarea id="paste" placeholder="Chạm giữ vào đây → chọn Dán (Paste)"></textarea>
+    <div class="row"><span id="pasteResult"></span><button id="clear" class="mini" type="button">Xoá</button></div>
+  </div>
+  <footer><button id="testbtn" type="button">🧪 Dán thử</button></footer>
+</div>
+<div id="flash"><div id="f1"></div><div id="f2"></div></div>
+<noscript><p style="position:fixed;bottom:0;left:0;right:0;margin:0;padding:12px;background:#dc2626;color:#fff">
+  Trình duyệt đang tắt JavaScript nên không copy được. Mở trang này bằng Safari.</p></noscript>
+<script src="copy.js"></script>
+<script src="trang.js"></script>
+</body>
+</html>
